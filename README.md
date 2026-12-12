@@ -5,6 +5,10 @@
 
 Semplice Bot Telegram per inviare post, foto e video su Facebook
 
+> ⚠️ **Progetto non più funzionante.** Dal 2018 Facebook ha rimosso il permesso `publish_actions`: le Graph API non permettono più di pubblicare sul profilo personale, quindi il bot non può funzionare. Il codice resta come archivio.
+>
+> Nota: i token degli utenti venivano salvati in chiaro in `token_id.txt`; se hai ancora un'istanza attiva, cancella quel file.
+
 <a href='https://t.me/facebook_publish_bot'><img src='img/telegram_badge.png' alt='Available on Telegram' height='60' /></a>
 
 ------------------------------------------------------------------------------------
